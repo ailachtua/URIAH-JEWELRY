@@ -185,6 +185,14 @@
    "ring": "Eleganza",
    "kind": "price",
    "buffer_post_id": "6b119304aab5fe0e6215975b"
+  },
+  {
+   "n": 24,
+   "date": "2026-12-04",
+   "time": "20:23",
+   "ring": "Eleganza",
+   "kind": "feeling",
+   "buffer_post_id": "6b12ab2aa62369c6f2dade77"
   }
  ]
 }
