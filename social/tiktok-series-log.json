@@ -204,7 +204,7 @@
   },
   {
    "n": 26,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "time": "13:37",
    "ring": "Estate",
    "kind": "price",
@@ -212,7 +212,7 @@
   },
   {
    "n": 27,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "time": "20:23",
    "ring": "Estate",
    "kind": "feeling",
@@ -220,7 +220,7 @@
   },
   {
    "n": 28,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "time": "09:13",
    "ring": "Micro-setting II",
    "kind": "ring",
@@ -228,7 +228,7 @@
   },
   {
    "n": 29,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "time": "13:37",
    "ring": "Micro-setting II",
    "kind": "detail",
@@ -236,7 +236,7 @@
   },
   {
    "n": 30,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "time": "20:23",
    "ring": "Micro-setting II",
    "kind": "feeling",
@@ -244,7 +244,7 @@
   },
   {
    "n": 31,
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "time": "09:13",
    "ring": "Eccelsa",
    "kind": "ring",
@@ -252,7 +252,7 @@
   },
   {
    "n": 32,
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "time": "13:37",
    "ring": "Eccelsa",
    "kind": "price",
@@ -260,7 +260,7 @@
   },
   {
    "n": 33,
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "time": "20:23",
    "ring": "Eccelsa",
    "kind": "feeling",
@@ -268,7 +268,7 @@
   },
   {
    "n": 34,
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "time": "09:13",
    "ring": "Eccellenza",
    "kind": "ring",
@@ -276,11 +276,83 @@
   },
   {
    "n": 35,
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "time": "13:37",
    "ring": "Eccellenza",
    "kind": "price",
    "buffer_post_id": "6b21da2a12bc60aa18bf8a1d"
+  },
+  {
+   "n": 36,
+   "date": "2026-12-16",
+   "time": "08:28",
+   "ring": "Eccellenza",
+   "kind": "feeling",
+   "buffer_post_id": "6b21dab2bd344c4527285fa4"
+  },
+  {
+   "n": 37,
+   "date": "2026-12-16",
+   "time": "08:28",
+   "ring": "Estro",
+   "kind": "ring",
+   "buffer_post_id": "6b21dabcc3be3b34d993f60a"
+  },
+  {
+   "n": 38,
+   "date": "2026-12-16",
+   "time": "08:28",
+   "ring": "Estro",
+   "kind": "price",
+   "buffer_post_id": "6b21dac7eef6e307abf0db5f"
+  },
+  {
+   "n": 39,
+   "date": "2026-12-16",
+   "time": "08:28",
+   "ring": "Estro",
+   "kind": "feeling",
+   "buffer_post_id": "6b21dad130d967cdc859cc40"
+  },
+  {
+   "n": 40,
+   "date": "2026-12-16",
+   "time": "08:28",
+   "ring": "Micro-setting III",
+   "kind": "ring",
+   "buffer_post_id": "6b21daeabd344c4527287198"
+  },
+  {
+   "n": 41,
+   "date": "2026-12-16",
+   "time": "08:28",
+   "ring": "Micro-setting III",
+   "kind": "detail",
+   "buffer_post_id": "6b21daf5eef6e307abf0e576"
+  },
+  {
+   "n": 42,
+   "date": "2026-12-16",
+   "time": "08:28",
+   "ring": "Micro-setting III",
+   "kind": "feeling",
+   "buffer_post_id": "6b21db00582d8d7ab294f85d"
+  },
+  {
+   "n": 43,
+   "date": "2026-12-16",
+   "time": "08:28",
+   "ring": "Eva",
+   "kind": "ring",
+   "buffer_post_id": "6b21db0beef6e307abf0f074"
+  },
+  {
+   "n": 44,
+   "date": "2026-12-16",
+   "time": "08:28",
+   "ring": "Eva",
+   "kind": "price",
+   "buffer_post_id": "6b21db15582d8d7ab294fbc0"
   }
  ]
 }
