@@ -353,6 +353,46 @@
    "ring": "Eva",
    "kind": "price",
    "buffer_post_id": "6b21db15582d8d7ab294fbc0"
+  },
+  {
+   "n": 45,
+   "date": "2026-12-16",
+   "time": "08:29",
+   "ring": "Eva",
+   "kind": "feeling",
+   "buffer_post_id": "6b21db20582d8d7ab294ff99"
+  },
+  {
+   "n": 46,
+   "date": "2026-12-16",
+   "time": "08:29",
+   "ring": "Eredità",
+   "kind": "ring",
+   "buffer_post_id": "6b21db3a582d8d7ab2950242"
+  },
+  {
+   "n": 47,
+   "date": "2026-12-16",
+   "time": "08:29",
+   "ring": "Eredità",
+   "kind": "detail",
+   "buffer_post_id": "6b21db44582d8d7ab295037c"
+  },
+  {
+   "n": 48,
+   "date": "2026-12-16",
+   "time": "08:29",
+   "ring": "Eredità",
+   "kind": "feeling",
+   "buffer_post_id": "6b21db4f30d967cdc859e960"
+  },
+  {
+   "n": 49,
+   "date": "2026-12-16",
+   "time": "08:29",
+   "ring": "Luce",
+   "kind": "ring",
+   "buffer_post_id": "6b21db5b12bc60aa18bfce83"
   }
  ]
 }
