@@ -193,6 +193,94 @@
    "ring": "Eleganza",
    "kind": "feeling",
    "buffer_post_id": "6b12ab2aa62369c6f2dade77"
+  },
+  {
+   "n": 25,
+   "date": "2026-12-16",
+   "time": "08:22",
+   "ring": "Estate",
+   "kind": "ring",
+   "buffer_post_id": "6b21d9e08abd92cf22b5dbf5"
+  },
+  {
+   "n": 26,
+   "date": "2026-12-16",
+   "time": "13:37",
+   "ring": "Estate",
+   "kind": "price",
+   "buffer_post_id": "6b21da15912e91d3ba467b3b"
+  },
+  {
+   "n": 27,
+   "date": "2026-12-16",
+   "time": "20:23",
+   "ring": "Estate",
+   "kind": "feeling",
+   "buffer_post_id": "6b21da16582d8d7ab294a9c1"
+  },
+  {
+   "n": 28,
+   "date": "2026-12-17",
+   "time": "09:13",
+   "ring": "Micro-setting II",
+   "kind": "ring",
+   "buffer_post_id": "6b21da16912e91d3ba467b3c"
+  },
+  {
+   "n": 29,
+   "date": "2026-12-17",
+   "time": "13:37",
+   "ring": "Micro-setting II",
+   "kind": "detail",
+   "buffer_post_id": "6b21da17582d8d7ab294a9ca"
+  },
+  {
+   "n": 30,
+   "date": "2026-12-17",
+   "time": "20:23",
+   "ring": "Micro-setting II",
+   "kind": "feeling",
+   "buffer_post_id": "6b21da18912e91d3ba467c66"
+  },
+  {
+   "n": 31,
+   "date": "2026-12-18",
+   "time": "09:13",
+   "ring": "Eccelsa",
+   "kind": "ring",
+   "buffer_post_id": "6b21da26582d8d7ab294b0ec"
+  },
+  {
+   "n": 32,
+   "date": "2026-12-18",
+   "time": "13:37",
+   "ring": "Eccelsa",
+   "kind": "price",
+   "buffer_post_id": "6b21da28bd344c45272832f6"
+  },
+  {
+   "n": 33,
+   "date": "2026-12-18",
+   "time": "20:23",
+   "ring": "Eccelsa",
+   "kind": "feeling",
+   "buffer_post_id": "6b21da2930d967cdc8599ad0"
+  },
+  {
+   "n": 34,
+   "date": "2026-12-19",
+   "time": "09:13",
+   "ring": "Eccellenza",
+   "kind": "ring",
+   "buffer_post_id": "6b21da2a30d967cdc8599ad1"
+  },
+  {
+   "n": 35,
+   "date": "2026-12-19",
+   "time": "13:37",
+   "ring": "Eccellenza",
+   "kind": "price",
+   "buffer_post_id": "6b21da2a12bc60aa18bf8a1d"
   }
  ]
 }
