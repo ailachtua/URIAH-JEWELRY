@@ -393,6 +393,22 @@
    "ring": "Luce",
    "kind": "ring",
    "buffer_post_id": "6b21db5b12bc60aa18bfce83"
+  },
+  {
+   "n": 50,
+   "date": "2026-12-17",
+   "time": "09:13",
+   "ring": "Luce",
+   "kind": "price",
+   "buffer_post_id": "6b21db6630d967cdc859eb3a"
+  },
+  {
+   "n": 51,
+   "date": "2026-12-17",
+   "time": "09:15",
+   "ring": "Luce",
+   "kind": "feeling",
+   "buffer_post_id": "6b21db6712bc60aa18bfcfaf"
   }
  ]
 }
