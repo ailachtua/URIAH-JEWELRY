@@ -409,6 +409,30 @@
    "ring": "Luce",
    "kind": "feeling",
    "buffer_post_id": "6b21db6712bc60aa18bfcfaf"
+  },
+  {
+   "n": 52,
+   "date": "2026-12-21",
+   "time": "09:13",
+   "ring": "Micro-setting IV",
+   "kind": "ring",
+   "buffer_post_id": "6b2488d8fe56bf747cdc28bb"
+  },
+  {
+   "n": 53,
+   "date": "2026-12-21",
+   "time": "13:37",
+   "ring": "Micro-setting IV",
+   "kind": "detail",
+   "buffer_post_id": "6b2488d8fe56bf747cdc28bc"
+  },
+  {
+   "n": 54,
+   "date": "2026-12-21",
+   "time": "20:23",
+   "ring": "Micro-setting IV",
+   "kind": "feeling",
+   "buffer_post_id": "6b2488d94487d8c96912596d"
   }
  ]
 }
