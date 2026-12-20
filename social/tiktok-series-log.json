@@ -244,7 +244,7 @@
   },
   {
    "n": 31,
-   "date": "2026-12-19",
+   "date": "2026-12-23",
    "time": "09:13",
    "ring": "Eccelsa",
    "kind": "ring",
@@ -252,7 +252,7 @@
   },
   {
    "n": 32,
-   "date": "2026-12-19",
+   "date": "2026-12-23",
    "time": "13:37",
    "ring": "Eccelsa",
    "kind": "price",
@@ -260,7 +260,7 @@
   },
   {
    "n": 33,
-   "date": "2026-12-19",
+   "date": "2026-12-23",
    "time": "20:23",
    "ring": "Eccelsa",
    "kind": "feeling",
@@ -433,6 +433,30 @@
    "ring": "Micro-setting IV",
    "kind": "feeling",
    "buffer_post_id": "6b2488d94487d8c96912596d"
+  },
+  {
+   "n": 55,
+   "date": "2026-12-22",
+   "time": "09:13",
+   "ring": "Legame",
+   "kind": "ring",
+   "buffer_post_id": "6b272bd2544619e160d3bec3"
+  },
+  {
+   "n": 56,
+   "date": "2026-12-22",
+   "time": "13:37",
+   "ring": "Legame",
+   "kind": "price",
+   "buffer_post_id": "6b272bd2cdca2b4c2a4ee1e6"
+  },
+  {
+   "n": 57,
+   "date": "2026-12-22",
+   "time": "20:23",
+   "ring": "Legame",
+   "kind": "feeling",
+   "buffer_post_id": "6b272bd3c7a6e541bd002a02"
   }
  ]
 }
