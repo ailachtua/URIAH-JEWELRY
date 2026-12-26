@@ -457,6 +457,30 @@
    "ring": "Legame",
    "kind": "feeling",
    "buffer_post_id": "6b272bd3c7a6e541bd002a02"
+  },
+  {
+   "n": 58,
+   "date": "2026-12-26",
+   "time": "11:23",
+   "ring": "Leggenda",
+   "kind": "ring",
+   "buffer_post_id": "6b2f14d56a8dfd2bf702b7af"
+  },
+  {
+   "n": 59,
+   "date": "2026-12-26",
+   "time": "15:37",
+   "ring": "Leggenda",
+   "kind": "price",
+   "buffer_post_id": "6b2f14d69150bd720a7a27f0"
+  },
+  {
+   "n": 60,
+   "date": "2026-12-26",
+   "time": "20:23",
+   "ring": "Leggenda",
+   "kind": "feeling",
+   "buffer_post_id": "6b2f14d61190b2fe84d200a0"
   }
  ]
 }
