@@ -505,6 +505,30 @@
    "ring": "Lucente",
    "kind": "feeling",
    "buffer_post_id": "6b306651b240e18b8731b729"
+  },
+  {
+   "n": 64,
+   "date": "2026-12-28",
+   "time": "11:23",
+   "ring": "Lago",
+   "kind": "ring",
+   "buffer_post_id": "6b31b7d7463a1e3678a53d24"
+  },
+  {
+   "n": 65,
+   "date": "2026-12-28",
+   "time": "15:37",
+   "ring": "Lago",
+   "kind": "price",
+   "buffer_post_id": "6b31b7d8d04507edc8b36928"
+  },
+  {
+   "n": 66,
+   "date": "2026-12-28",
+   "time": "20:23",
+   "ring": "Lago",
+   "kind": "feeling",
+   "buffer_post_id": "6b31b7d97b4f623d92b2a145"
   }
  ]
 }
